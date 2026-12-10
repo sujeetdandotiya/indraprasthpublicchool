@@ -1,0 +1,348 @@
+
+/* HEADER */
+.school-header {
+  width: 100%;
+  background: #fff;
+  position: relative;
+  z-index: 1000;
+}
+
+/* TOP BAR */
+.top-info-header {
+  background: #f7f9fa;
+  padding: 5px 3.3%;
+  border-bottom: 1px solid #eee;
+}
+
+.top-info-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.dise-code,
+.top-contact-items a {
+  color: #13a2b8;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.top-contact-items {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* SCHOOL BRANDING */
+.school-branding {
+  min-height: 195px;
+  padding: 20px 3.5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+}
+
+.school-logo {
+  position: absolute;
+  left: 3.5%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.school-logo img {
+  width: 130px;
+  height: 125px;
+  object-fit: contain;
+}
+
+.logo-placeholder {
+  width: 110px;
+  height: 110px;
+  background: #f58220;
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.school-brand-content h1 {
+  font-family: Georgia, serif;
+  color: #075d43;
+  font-size: clamp(28px, 4.2vw, 56px);
+  font-weight: bold;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.school-brand-content p {
+  font-size: 19px;
+  font-weight: 600;
+  color: #075d43;
+  margin: 5px 0 2px;
+}
+
+.school-address {
+  font-size: 15px;
+  color: #075d43;
+  font-weight: 600;
+}
+
+/* NAVIGATION BAR */
+.main-navigation {
+  background: #17a1b5;
+  min-height: 55px;
+  padding: 0 3.3%;
+}
+
+.navigation-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.navigation-links > a,
+.nav-dropdown > button {
+  min-height: 55px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: #fff;
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  font-family: inherit;
+  transition: 0.25s;
+}
+
+.navigation-links > a:hover,
+.nav-dropdown > button:hover,
+.navigation-links .active {
+  background: #087d91;
+  color: #fff;
+}
+
+.nav-arrow {
+  font-size: 17px;
+}
+
+/* DROPDOWN */
+.nav-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 230px;
+  background: white;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.17);
+  border-top: 3px solid #f58220;
+  z-index: 2000;
+  animation: dropdownShow 0.2s ease;
+}
+
+@keyframes dropdownShow {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-menu a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 15px;
+  color: #174d40;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #eee;
+  transition: 0.2s;
+}
+
+.dropdown-menu a:hover {
+  background: #e9f7f8;
+  color: #0794a9;
+  padding-left: 20px;
+}
+
+/* LOGIN AND DASHBOARD */
+.nav-login,
+.nav-dashboard-btn {
+  background: #f58220 !important;
+  border-radius: 4px;
+  margin: 8px 3px;
+  min-height: 38px !important;
+  padding: 0 13px !important;
+}
+
+.nav-user-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.session-timer-badge {
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.nav-logout-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 11px 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.nav-user-actions a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.mobile-menu-btn {
+  display: none;
+}
+
+/* TABLET */
+@media (max-width: 1050px) {
+  .navigation-links > a,
+  .nav-dropdown > button {
+    font-size: 13px;
+    padding: 0 8px;
+  }
+
+  .school-brand-content h1 {
+    font-size: 40px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .top-info-inner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .top-contact-items {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 15px;
+  }
+
+  .school-branding {
+    min-height: 150px;
+    padding: 15px 10px;
+    flex-direction: column;
+  }
+
+  .school-logo {
+    position: static;
+    transform: none;
+    margin-bottom: 8px;
+  }
+
+  .school-logo img {
+    width: 75px;
+    height: 70px;
+  }
+
+  .school-brand-content h1 {
+    font-size: 26px;
+  }
+
+  .school-brand-content p {
+    font-size: 15px;
+  }
+
+  .school-address {
+    font-size: 12px;
+  }
+
+  .main-navigation {
+    padding: 0;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+    width: 100%;
+    height: 48px;
+    text-align: left;
+    padding: 0 20px;
+    background: #17a1b5;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  .navigation-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .navigation-links.show {
+    display: flex;
+  }
+
+  .navigation-links > a,
+  .nav-dropdown > button {
+    min-height: 45px;
+    width: 100%;
+    justify-content: flex-start;
+    padding: 0 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+  }
+
+  .nav-dropdown {
+    width: 100%;
+  }
+
+  .dropdown-menu {
+    position: static;
+    width: 100%;
+    box-shadow: none;
+    border-top: none;
+  }
+
+  .dropdown-menu a {
+    padding-left: 35px;
+  }
+
+  .nav-user-actions {
+    flex-wrap: wrap;
+    padding: 12px 18px;
+  }
+
+  .nav-login,
+  .nav-dashboard-btn {
+    margin: 5px 12px;
+  }
+}
